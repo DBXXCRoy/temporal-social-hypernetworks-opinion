@@ -10,6 +10,9 @@ sentiment/data/intermediate/
 simulation/results/*.png
 sentiment/*.png
 
+# Jupyter Notebook
+*.ipynb
+
 # Python缓存
 __pycache__/
 *.pyc
